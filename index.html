@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>New Year</title>
+<meta name="description" content="A little something waiting for you.">
+<meta name="theme-color" content="#210103">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="New Year">
+<meta property="og:description" content="A little something waiting for you.">
+<meta property="og:image" content="/assets/gift.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Open your gift.">
+<link rel="icon" href="assets/icon.webp">
+<link rel="preload" href="assets/cormorant-garamond-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/great-vibes-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main>
+  <section id="countdown" class="stage" aria-label="Countdown to New Year 2027">
+    <svg id="dial" viewBox="0 0 576 460" text-anchor="middle" fill="currentColor" role="timer" aria-label="New Year 2027">
+      <text x="291" y="100" font-size="117" font-weight="600" letter-spacing="7">2027</text>
+      <text x="292" y="149" class="fine" font-size="19" letter-spacing="7">NEW YEAR</text>
+      <text x="288" y="217" class="script" font-size="73">Countdown</text>
+      <g font-size="50" font-weight="500" letter-spacing="2" id="values">
+        <text x="120" y="324">00</text><text x="227" y="324">00</text><text x="337" y="324">00</text><text x="451" y="324">00</text>
+      </g>
+      <g font-size="24" class="fine">
+        <text x="173" y="319">:</text><text x="280" y="319">:</text><text x="394" y="319">:</text>
+      </g>
+      <g class="fine" font-size="16" letter-spacing="4">
+        <text x="120" y="360">DAYS</text><text x="227" y="360">HOURS</text><text x="337" y="360">MINUTES</text><text x="451" y="360">SECONDS</text>
+      </g>
+      <text x="288" y="431" font-size="24.5" fill="#e5c9c3">Come back on the night of December 31, at 12.</text>
+    </svg>
+  </section>
+  <section id="party" class="stage" hidden>
+    <h1 class="script"><span>Happy</span><span>New Year</span></h1>
+  </section>
+  <section id="gift" class="stage" hidden lang="ar" dir="rtl">
+    <button id="open" aria-label="افتحي جوابك يا منونتي">
+      <span class="to">ليكي يا منونتي</span>
+      <span class="envelope"><img src="assets/seal.webp" width="424" height="304" alt=""></span>
+      <span class="action">افتحي الجواب</span>
+    </button>
+  </section>
+  <div id="story" hidden lang="ar" dir="rtl">
+    <section class="song" aria-label="موسيقى كريسماس">
+      <div class="player">
+        <button id="play" aria-label="تشغيل الموسيقى"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="playShape" d="M6 3v18l15-9z"/></svg></button>
+        <div class="song-title">كريسماس</div>
+        <div class="timeline" dir="ltr">
+          <span id="elapsed">0:00</span>
+          <input type="range" id="seek" min="0" max="84" step=".01" value="0" aria-label="توقيت الموسيقى">
+          <span id="duration">1:24</span>
+        </div>
+        <button id="mute" aria-label="كتم الصوت"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9h4l6-5v16l-6-5H2z"/><path id="volumeShape" d="M15 8q4 4 0 8M18 5q7 7 0 14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+      </div>
+      <audio id="track" preload="metadata" src="assets/christmas.mp3"></audio>
+    </section>
+    <article class="letter" tabindex="-1" aria-labelledby="recipient">
+      <header>
+        <h2 id="recipient">منة الله احمد السيد محمد</h2>
+        <p>حابب اقول ليكي ي بنوتي قبل م ندخل</p>
+        <strong dir="ltr">2027</strong>
+      </header>
+      <div class="words">
+        <p>كل يوم بحبك عن اليوم الي قبله حبي ليكي بيزيد ف قلبي عمري ما عرفت ابطل احبك عشان انا كل يوم بتمني من ربنا اننا منبعدش عن بعض ابدا ربنا خليكي ليا روح قلبي نفضل سوا العمر كله علشان انا مليش غيرك حرفيا ف الدنيا دي كلها والله انتي الدنيا بلفيها انتي كل حاجة حلوه ليا حرفيا انتي بقيتي حته مني ومقدرش استغنا عنك ف يوم من الايام مقدرش اعيش يوم. وانتي مش معايا🥰🌎🙈♥️</p>
+        <p>انا بحبك بجد وبتمني من قلبي اننا نفضل مع بعض وتكمل حيتنا مع بعض و منبعدش ابدا ومنتفرقش ابدا مهما حصل مهما عدينا بظروف وومشاكل 🥹♥️🫂</p>
+        <p>ونفسي نفضل سوا مع بعض و مفيش حاجه تقدر تفرقنا عن بعض وانشاء الله مفيش حاجة تقدر تفرقنا عن بعض عشان اصلا مليش غيرك ف الدنيا ، عمتا مش هعرف اعيش🙈♥️🫂🌎✨</p>
+        <p>يا اجمل حاجه حصلتلي في 2025 و 2026 وبأذن الله 2027 مع بعض 🥰🙈♥️</p>
+        <p>واجمل حاجه حصلتلي في الدنيا هو انتي ياللي خلتيني اعيش اجمل حياة في الدنيا واعيش معاكي لحظات معشتهاش قبل كده 🙈♥️</p>
+        <p>معاكي الدنيا ليها طعم تاني و معاكي انا عاوز اعيش و عاوز احققلك كل اللي بتتمنيه و عمري في حياتي معملت كده ولا تفكيري وحياتي كانت هتبقا كده غير بوجودك انتي عشان انتي معايا انا مش بفكر في حاجه تانية غير فيكي و ازاي اقدر اسعدك ديما ينور عنيا 🥹🙈♥️</p>
+        <p class="sign">بــــحــــبــــگ يــام حـــور ووعـــد وزيـــن وروح وحـــيــاة و امي بقا اولهم كلهم 🤭🙈♥️♥️♥️♥️🫂🌎✨</p>
+      </div>
+    </article>
+    <section class="memories" aria-labelledby="album">
+      <h2 id="album">ذكرياتنا سوا</h2>
+      <figure><img loading="lazy" decoding="async" src="assets/Img1.webp" width="704" height="1498" alt="محادثة يوم ١٤ ديسمبر ٢٠٢٥"></figure>
+      <figure><img loading="lazy" decoding="async" src="assets/Img2.webp" width="1080" height="1575" alt="حفنة فشار في إيد منة"></figure>
+      <figure><img loading="lazy" decoding="async" src="assets/Img3.webp" width="1080" height="1315" alt="إيد بكم أزرق في الشمس"></figure>
+      <figure><img loading="lazy" decoding="async" src="assets/Img4.webp" width="960" height="1280" alt="الإسورتين الأبيض والأسود مع بعض"></figure>
+      <figure><img loading="lazy" decoding="async" src="assets/Img5.webp" width="720" height="1280" alt="الساعة وخاتم الفراشة"></figure>
+      <figure><img loading="lazy" decoding="async" src="assets/Img6.webp" width="1224" height="1514" alt="الخاتم الأزرق والمانيكير الأحمر"></figure>
+      <figure><img loading="lazy" decoding="async" src="assets/Img7.webp" width="1024" height="1536" alt="اسم منة والفراشة الوردية"></figure>
+      <figure class="drawing"><img loading="lazy" decoding="async" src="assets/Img8.webp" width="910" height="1600" alt="رسمة قلبين باسم منة ومحمد"></figure>
+    </section>
+    <footer id="ending">
+      <span class="heart" aria-hidden="true">♥</span>
+      <h2>يوم ما بدأت حكايتنا</h2>
+      <time datetime="2025-12-14" dir="ltr">14-12-2025</time>
+      <p>وكل سنة وإحنا سوا يا منونتي</p>
+      <button id="reread">اقري الجواب تاني</button>
+    </footer>
+  </div>
+</main>
+</body>
+</html>
